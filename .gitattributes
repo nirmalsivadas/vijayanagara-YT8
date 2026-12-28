@@ -1,0 +1,4 @@
+* -text
+*.part* binary
+*.qgz binary
+*.tif binary

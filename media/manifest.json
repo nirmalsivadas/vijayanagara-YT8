@@ -1,0 +1,49 @@
+{
+  "outputs/Vijayanagara_Recut.mp4": {
+    "size": 120307233,
+    "sha256": "7a66f68a6a7c056fe7375bee8957830df1ca97674c5fd9522a092fb1c34419f5",
+    "parts": [
+      "media/Vijayanagara_Recut.mp4.part001",
+      "media/Vijayanagara_Recut.mp4.part002",
+      "media/Vijayanagara_Recut.mp4.part003",
+      "media/Vijayanagara_Recut.mp4.part004",
+      "media/Vijayanagara_Recut.mp4.part005",
+      "media/Vijayanagara_Recut.mp4.part006",
+      "media/Vijayanagara_Recut.mp4.part007",
+      "media/Vijayanagara_Recut.mp4.part008",
+      "media/Vijayanagara_Recut.mp4.part009",
+      "media/Vijayanagara_Recut.mp4.part010",
+      "media/Vijayanagara_Recut.mp4.part011",
+      "media/Vijayanagara_Recut.mp4.part012",
+      "media/Vijayanagara_Recut.mp4.part013",
+      "media/Vijayanagara_Recut.mp4.part014",
+      "media/Vijayanagara_Recut.mp4.part015",
+      "media/Vijayanagara_Recut.mp4.part016",
+      "media/Vijayanagara_Recut.mp4.part017",
+      "media/Vijayanagara_Recut.mp4.part018",
+      "media/Vijayanagara_Recut.mp4.part019",
+      "media/Vijayanagara_Recut.mp4.part020"
+    ]
+  },
+  "Recut/source/music-177.1s-7526b8141d42.wav": {
+    "size": 34003244,
+    "sha256": "71a4dfefcb9c60d5a786b94c378c4afd23e0e9db82ef54a67d33605398a5c550",
+    "parts": [
+      "media/music-177.1s-7526b8141d42.wav.part001",
+      "media/music-177.1s-7526b8141d42.wav.part002",
+      "media/music-177.1s-7526b8141d42.wav.part003",
+      "media/music-177.1s-7526b8141d42.wav.part004",
+      "media/music-177.1s-7526b8141d42.wav.part005",
+      "media/music-177.1s-7526b8141d42.wav.part006"
+    ]
+  },
+  "Recut/source/music-88s-629fb95f5ab5.wav": {
+    "size": 16896044,
+    "sha256": "e87041a117f3b9bcdda17bdeaa00b9eb80965add6316c50ec395a5eac84ca896",
+    "parts": [
+      "media/music-88s-629fb95f5ab5.wav.part001",
+      "media/music-88s-629fb95f5ab5.wav.part002",
+      "media/music-88s-629fb95f5ab5.wav.part003"
+    ]
+  }
+}

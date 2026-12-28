@@ -1,0 +1,750 @@
+{
+  "levels": {
+    "voiceRms": -22.209,
+    "scoreRms": -38.946,
+    "effectsRms": -44.952,
+    "masterRms": -21.712,
+    "gain": 1.0450810194015503,
+    "peak": 0.8660000562667847
+  },
+  "cues": [
+    {
+      "at": 0,
+      "sound": "Prologue",
+      "duration": 14.46,
+      "target": -31
+    },
+    {
+      "at": 0,
+      "sound": "Bell",
+      "duration": 2.52,
+      "target": -42
+    },
+    {
+      "at": 4.21,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 4.53,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 4.72,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 8.7,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 9.02,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 9.209999999999999,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 13.53,
+      "sound": "Wind transition",
+      "duration": 1.22,
+      "target": -44
+    },
+    {
+      "at": 13.98,
+      "sound": "Foundation",
+      "duration": 13.0,
+      "target": -33
+    },
+    {
+      "at": 15.24,
+      "sound": "Bell",
+      "duration": 2.52,
+      "target": -42
+    },
+    {
+      "at": 19.44,
+      "sound": "Wind transition",
+      "duration": 1.22,
+      "target": -44
+    },
+    {
+      "at": 20.13,
+      "sound": "River",
+      "duration": 3.1,
+      "target": -43
+    },
+    {
+      "at": 26.36,
+      "sound": "Kampana",
+      "duration": 13.34,
+      "target": -32
+    },
+    {
+      "at": 27.11,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 27.43,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 27.62,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 30.05,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 30.37,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 30.49,
+      "sound": "Field ambience",
+      "duration": 2.36,
+      "target": -44
+    },
+    {
+      "at": 30.560000000000002,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 31.653,
+      "sound": "Shield",
+      "duration": 1.06,
+      "target": -37
+    },
+    {
+      "at": 31.665,
+      "sound": "Blade impact",
+      "duration": 0.416,
+      "target": -30
+    },
+    {
+      "at": 31.683,
+      "sound": "Steel ring",
+      "duration": 1.1,
+      "target": -36
+    },
+    {
+      "at": 33.41,
+      "sound": "Bell",
+      "duration": 2.52,
+      "target": -42
+    },
+    {
+      "at": 37.61,
+      "sound": "Wind transition",
+      "duration": 1.22,
+      "target": -44
+    },
+    {
+      "at": 39,
+      "sound": "Doab",
+      "duration": 19.82,
+      "target": -33
+    },
+    {
+      "at": 45.5,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 45.82,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 46.01,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 48.089999999999996,
+      "sound": "Field ambience",
+      "duration": 2.36,
+      "target": -44
+    },
+    {
+      "at": 49.253,
+      "sound": "Shield",
+      "duration": 1.06,
+      "target": -37
+    },
+    {
+      "at": 49.265,
+      "sound": "Blade impact",
+      "duration": 0.416,
+      "target": -30
+    },
+    {
+      "at": 49.282999999999994,
+      "sound": "Steel ring",
+      "duration": 1.1,
+      "target": -36
+    },
+    {
+      "at": 50,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 50.32,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 50.51,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 52.1,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 52.42,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 52.61,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 58.07,
+      "sound": "Sangama",
+      "duration": 18.85,
+      "target": -33
+    },
+    {
+      "at": 58.230000000000004,
+      "sound": "Wind transition",
+      "duration": 1.22,
+      "target": -44
+    },
+    {
+      "at": 61.87,
+      "sound": "Bell",
+      "duration": 2.52,
+      "target": -42
+    },
+    {
+      "at": 70.17,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 70.49,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 70.68,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 76.08999999999999,
+      "sound": "Wind transition",
+      "duration": 1.22,
+      "target": -44
+    },
+    {
+      "at": 76.3,
+      "sound": "Royal court",
+      "duration": 10.49,
+      "target": -32
+    },
+    {
+      "at": 82.53,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 82.85,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 83.04,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 83.45,
+      "sound": "Bell",
+      "duration": 2.52,
+      "target": -42
+    },
+    {
+      "at": 84.49,
+      "sound": "Bell",
+      "duration": 2.52,
+      "target": -42
+    },
+    {
+      "at": 86.15,
+      "sound": "Raichur",
+      "duration": 11.17,
+      "target": -31
+    },
+    {
+      "at": 86.56,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 86.88,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 87.07000000000001,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 88.56,
+      "sound": "Elephant",
+      "duration": 1.6,
+      "target": -43
+    },
+    {
+      "at": 89.11,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 89.42999999999999,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 89.62,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 89.86,
+      "sound": "Heavy battery",
+      "duration": 1.3,
+      "target": -35
+    },
+    {
+      "at": 89.86,
+      "sound": "Artillery tail",
+      "duration": 1.0,
+      "target": -35
+    },
+    {
+      "at": 90.10000000000001,
+      "sound": "Field ambience",
+      "duration": 2.36,
+      "target": -44
+    },
+    {
+      "at": 91.263,
+      "sound": "Shield",
+      "duration": 1.06,
+      "target": -37
+    },
+    {
+      "at": 91.275,
+      "sound": "Blade impact",
+      "duration": 0.416,
+      "target": -30
+    },
+    {
+      "at": 91.293,
+      "sound": "Steel ring",
+      "duration": 1.1,
+      "target": -36
+    },
+    {
+      "at": 92.58,
+      "sound": "Bell",
+      "duration": 2.52,
+      "target": -42
+    },
+    {
+      "at": 93.67,
+      "sound": "Heavy battery",
+      "duration": 1.3,
+      "target": -35
+    },
+    {
+      "at": 93.67,
+      "sound": "Artillery tail",
+      "duration": 1.0,
+      "target": -35
+    },
+    {
+      "at": 94.21,
+      "sound": "Heavy battery",
+      "duration": 1.3,
+      "target": -35
+    },
+    {
+      "at": 94.21,
+      "sound": "Artillery tail",
+      "duration": 1.0,
+      "target": -35
+    },
+    {
+      "at": 95.24,
+      "sound": "Heavy battery",
+      "duration": 1.3,
+      "target": -35
+    },
+    {
+      "at": 95.24,
+      "sound": "Artillery tail",
+      "duration": 1.0,
+      "target": -35
+    },
+    {
+      "at": 96.39999999999999,
+      "sound": "Wind transition",
+      "duration": 1.22,
+      "target": -44
+    },
+    {
+      "at": 96.69,
+      "sound": "Commerce",
+      "duration": 13.31,
+      "target": -33
+    },
+    {
+      "at": 100.02,
+      "sound": "River",
+      "duration": 3.1,
+      "target": -43
+    },
+    {
+      "at": 100.14,
+      "sound": "Market and courtyard",
+      "duration": 3.5,
+      "target": -44
+    },
+    {
+      "at": 103.5,
+      "sound": "Market and courtyard",
+      "duration": 3.5,
+      "target": -44
+    },
+    {
+      "at": 104.23,
+      "sound": "River",
+      "duration": 3.1,
+      "target": -43
+    },
+    {
+      "at": 105.1,
+      "sound": "Oars",
+      "duration": 2.6,
+      "target": -45
+    },
+    {
+      "at": 107.77,
+      "sound": "Wind transition",
+      "duration": 1.22,
+      "target": -44
+    },
+    {
+      "at": 108.35,
+      "sound": "River",
+      "duration": 3.1,
+      "target": -43
+    },
+    {
+      "at": 109.29,
+      "sound": "Capital",
+      "duration": 19.28,
+      "target": -34
+    },
+    {
+      "at": 111.45,
+      "sound": "River",
+      "duration": 3.1,
+      "target": -43
+    },
+    {
+      "at": 114.32,
+      "sound": "Bell",
+      "duration": 2.52,
+      "target": -42
+    },
+    {
+      "at": 115.2,
+      "sound": "Market and courtyard",
+      "duration": 3.5,
+      "target": -44
+    },
+    {
+      "at": 120.34,
+      "sound": "Market and courtyard",
+      "duration": 3.5,
+      "target": -44
+    },
+    {
+      "at": 125.02,
+      "sound": "Market and courtyard",
+      "duration": 3.5,
+      "target": -44
+    },
+    {
+      "at": 127.83,
+      "sound": "Alliances",
+      "duration": 10.17,
+      "target": -34
+    },
+    {
+      "at": 137.14,
+      "sound": "Wind transition",
+      "duration": 1.22,
+      "target": -44
+    },
+    {
+      "at": 137.32,
+      "sound": "Talikota",
+      "duration": 17.03,
+      "target": -31
+    },
+    {
+      "at": 140.94,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 141.26,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 141.45,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 143.34,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 143.66,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 143.79,
+      "sound": "Elephant",
+      "duration": 1.6,
+      "target": -43
+    },
+    {
+      "at": 143.85,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 145.08,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 145.4,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 145.59,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 146.23999999999998,
+      "sound": "Field ambience",
+      "duration": 2.36,
+      "target": -44
+    },
+    {
+      "at": 146.28,
+      "sound": "Heavy battery",
+      "duration": 1.3,
+      "target": -35
+    },
+    {
+      "at": 146.28,
+      "sound": "Artillery tail",
+      "duration": 1.0,
+      "target": -35
+    },
+    {
+      "at": 147.403,
+      "sound": "Shield",
+      "duration": 1.06,
+      "target": -37
+    },
+    {
+      "at": 147.415,
+      "sound": "Blade impact",
+      "duration": 0.416,
+      "target": -30
+    },
+    {
+      "at": 147.433,
+      "sound": "Steel ring",
+      "duration": 1.1,
+      "target": -36
+    },
+    {
+      "at": 153.56,
+      "sound": "Aftermath",
+      "duration": 15.55,
+      "target": -35
+    },
+    {
+      "at": 153.81,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 154.02,
+      "sound": "Dry wind",
+      "duration": 3.94,
+      "target": -39
+    },
+    {
+      "at": 154.13,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 154.32,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 157.87,
+      "sound": "Wind transition",
+      "duration": 1.22,
+      "target": -44
+    },
+    {
+      "at": 159.54,
+      "sound": "Infantry",
+      "duration": 1.94,
+      "target": -38
+    },
+    {
+      "at": 159.85999999999999,
+      "sound": "Hooves",
+      "duration": 1.47,
+      "target": -39
+    },
+    {
+      "at": 160.04999999999998,
+      "sound": "Equipment",
+      "duration": 1.27,
+      "target": -45
+    },
+    {
+      "at": 162.37,
+      "sound": "Bell",
+      "duration": 2.52,
+      "target": -42
+    },
+    {
+      "at": 165.38,
+      "sound": "Bell",
+      "duration": 2.52,
+      "target": -42
+    },
+    {
+      "at": 170.83,
+      "sound": "Coda",
+      "duration": 7.67,
+      "target": -31
+    },
+    {
+      "at": 173.4,
+      "sound": "Wind transition",
+      "duration": 1.22,
+      "target": -44
+    },
+    {
+      "at": 174.36,
+      "sound": "Bell",
+      "duration": 2.52,
+      "target": -42
+    },
+    {
+      "at": 175,
+      "sound": "River",
+      "duration": 3.1,
+      "target": -43
+    }
+  ]
+}

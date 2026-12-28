@@ -1,0 +1,45 @@
+{
+  "movie": "Vijayanagara_Recut.mp4",
+  "sha256": "7a66f68a6a7c056fe7375bee8957830df1ca97674c5fd9522a092fb1c34419f5",
+  "size": 120307233,
+  "seconds": "178.500000",
+  "videoDuration": "178.500000",
+  "audioDuration": "178.500000",
+  "video": "h264",
+  "audio": "aac",
+  "frames": 5355,
+  "rate": "30/1",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "identicalAdjacentMapFrames": [],
+  "black": [],
+  "fullDecode": "ok",
+  "subtitles": 68,
+  "textMatchIgnoringWhitespaceAndDeliveryTags": true,
+  "subtitleEdges": [],
+  "captionsNotSeenAtMidpoint": [],
+  "mix": "Integrated loudness:\n    I:         -16.8 LUFS\n    Threshold: -27.0 LUFS\n\n  Loudness range:\n    LRA:         2.3 LU\n    Threshold: -36.9 LUFS\n    LRA low:   -18.1 LUFS\n    LRA high:  -15.8 LUFS\n\n  True peak:\n    Peak:       -1.7 dBFS\n[out#0/null @ 000002368cd25240] video:0KiB audio:30749KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:02:58.50 bitrate=N/A speed=  95x elapsed=0:00:01.87",
+  "shots": 42,
+  "chapters": 11,
+  "layers": 19,
+  "politicalChangesInShot": 18,
+  "routes": {
+    "raid": 3,
+    "march": 18,
+    "court": 3,
+    "sea": 4,
+    "trade": 6,
+    "water": 2,
+    "patron": 1,
+    "diplomacy": 2
+  },
+  "clashes": [
+    "Madurai:31.7",
+    "Kauthal:49.3",
+    "Field:91.31",
+    "Tangadi:147.45"
+  ],
+  "illustrations": 20
+}

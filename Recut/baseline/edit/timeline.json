@@ -1,0 +1,1335 @@
+[
+ {
+  "start": 0,
+  "chapter": 1,
+  "era": 14,
+  "camera": [
+   77.8,
+   14.35,
+   14.95
+  ],
+  "to": [
+   77.25,
+   14.09,
+   13.53
+  ],
+  "date": "1336  –  17TH CENTURY",
+  "title": "Vijayanagara",
+  "note": "THE EMPIRE THAT SHAPED SOUTHERN INDIA",
+  "labels": [
+   "Hampi",
+   "Raichur",
+   "Madurai",
+   "Goa",
+   "GOLD",
+   "ARAB",
+   "BAY"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 1,
+  "stop": 117
+ },
+ {
+  "start": 117,
+  "chapter": 1,
+  "era": 0,
+  "camera": [
+   77.7,
+   19.25,
+   22.6
+  ],
+  "to": [
+   77.43,
+   18.7,
+   21.99
+  ],
+  "date": "c. 1308  –  1311",
+  "title": "The southern raids",
+  "note": "MALIK KAFUR   /   RAIDS & TRIBUTE",
+  "labels": [
+   "Delhi",
+   "Devagiri",
+   "Warangal",
+   "Dwarasamudra",
+   "Madurai",
+   "DELHI",
+   "YAD",
+   "KAK",
+   "HOY",
+   "PAN"
+  ],
+  "routes": [
+   "k1:4.05:7.64",
+   "k2:7.65:9.56",
+   "k3:8.41:11.94",
+   "old:4:5.65",
+   "bay:4:5.65"
+  ],
+  "battle": "",
+  "changes": [],
+  "id": 2,
+  "stop": 364
+ },
+ {
+  "start": 364,
+  "chapter": 1,
+  "era": 0,
+  "camera": [
+   77.5,
+   15.42,
+   14.75
+  ],
+  "to": [
+   77.85,
+   15.21,
+   13.28
+  ],
+  "date": "1323  –  EARLY 1330s",
+  "title": "Delhi reaches Madurai",
+  "note": "TUGHLUQ CONQUEST   /   PROVINCE OF MA’BAR",
+  "labels": [
+   "Devagiri",
+   "Warangal",
+   "Dwarasamudra",
+   "Madurai",
+   "DELS",
+   "MABAR"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [
+   [
+    12.22,
+    1
+   ]
+  ],
+  "id": 3,
+  "stop": 419
+ },
+ {
+  "start": 419,
+  "chapter": 2,
+  "era": 1,
+  "camera": [
+   76.58,
+   15.02,
+   4.98
+  ],
+  "to": [
+   76.49,
+   15.33,
+   3.28
+  ],
+  "date": "1336",
+  "title": "A kingdom takes root",
+  "note": "HARIHARA I   /   BUKKA RAYA I",
+  "labels": [
+   "Hampi!",
+   "Mudgal",
+   "Raichur",
+   "Adoni",
+   "TUNG",
+   "KRISH"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [
+   [
+    15.1,
+    2
+   ]
+  ],
+  "id": 4,
+  "stop": 598
+ },
+ {
+  "start": 598,
+  "chapter": 2,
+  "era": 2,
+  "camera": [
+   76.474,
+   15.343,
+   0.066
+  ],
+  "to": [
+   76.474,
+   15.343,
+   0.055
+  ],
+  "date": "1336  ONWARDS",
+  "title": "The river capital",
+  "note": "TWO BANKS OF THE TUNGABHADRA",
+  "labels": [
+   "Hampi",
+   "Anegundi",
+   "LOCALR"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 5,
+  "stop": 701
+ },
+ {
+  "start": 701,
+  "chapter": 4,
+  "era": 4,
+  "camera": [
+   77.68,
+   12.82,
+   8.2
+  ],
+  "to": [
+   77.68,
+   12.82,
+   7.585
+  ],
+  "date": "c. 1360s",
+  "title": "The Tamil frontier",
+  "note": "CRIMSON   /   MADURAI SULTANATE",
+  "labels": [
+   "Hampi",
+   "Kanchi",
+   "Srirangam",
+   "Madurai",
+   "TAMIL",
+   "PAND",
+   "KAV"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 6,
+  "stop": 799
+ },
+ {
+  "start": 799,
+  "chapter": 4,
+  "era": 4,
+  "camera": [
+   77.68,
+   12.65,
+   7.3
+  ],
+  "to": [
+   77.97,
+   12.38,
+   6.78
+  ],
+  "date": "c. 1371",
+  "title": "The road to Madurai",
+  "note": "KUMARA KAMPANA   /   CAMPAIGN AREA",
+  "labels": [
+   "Hampi",
+   "Kanchi",
+   "Srirangam",
+   "Madurai",
+   "TAMIL",
+   "KAV"
+  ],
+  "routes": [
+   "Kampana:26.97:31.67"
+  ],
+  "battle": "Madurai:31.7",
+  "changes": [
+   [
+    32.09,
+    5
+   ]
+  ],
+  "id": 7,
+  "stop": 998
+ },
+ {
+  "start": 998,
+  "chapter": 4,
+  "era": 5,
+  "camera": [
+   78.53,
+   10.45,
+   4.45
+  ],
+  "to": [
+   78.53,
+   10.45,
+   4.11625
+  ],
+  "date": "1370s",
+  "title": "Madhura Vijayam",
+  "note": "GANGADEVI   /   THE CONQUEST IN VERSE",
+  "labels": [
+   "Madurai",
+   "Srirangam",
+   "Thanjavur",
+   "KAV",
+   "SOUTH"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 8,
+  "stop": 1142
+ },
+ {
+  "start": 1142,
+  "chapter": 3,
+  "era": 2,
+  "camera": [
+   76.51,
+   17.28,
+   9.1
+  ],
+  "to": [
+   76.84,
+   16.81,
+   7.04
+  ],
+  "date": "1347",
+  "title": "A northern rival",
+  "note": "ALAUDDIN HASAN BAHMAN SHAH",
+  "labels": [
+   "Devagiri",
+   "Gulbarga",
+   "Bidar",
+   "Raichur",
+   "Hampi",
+   "BAH",
+   "KRISH",
+   "TUNG"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [
+   [
+    40.51,
+    3
+   ]
+  ],
+  "id": 9,
+  "stop": 1362
+ },
+ {
+  "start": 1362,
+  "chapter": 5,
+  "era": 5,
+  "camera": [
+   76.94,
+   16.49,
+   4.61
+  ],
+  "to": [
+   76.94,
+   16.49,
+   4.2642500000000005
+  ],
+  "date": "1366  –  1367",
+  "title": "The Raichur Doab",
+  "note": "BUKKA SEIZES MUDGAL   /   BAHMANI RESPONSE",
+  "labels": [
+   "Hampi",
+   "Mudgal",
+   "Raichur",
+   "Gulbarga",
+   "KRISH",
+   "TUNG"
+  ],
+  "routes": [
+   "Bukka:45.52:46.99",
+   "Muhammad:46.79:49.28"
+  ],
+  "battle": "Kauthal:49.3",
+  "changes": [
+   [
+    47,
+    6
+   ],
+   [
+    49.3,
+    5
+   ]
+  ],
+  "id": 10,
+  "stop": 1497
+ },
+ {
+  "start": 1497,
+  "chapter": 5,
+  "era": 7,
+  "camera": [
+   76.96,
+   16.36,
+   3.9
+  ],
+  "to": [
+   76.94,
+   16.34,
+   3.55
+  ],
+  "date": "1443",
+  "title": "Between two rivers",
+  "note": "MUDGAL TAKEN   /   RAICHUR BESIEGED",
+  "labels": [
+   "Raichur",
+   "Mudgal",
+   "Hampi",
+   "Bidar",
+   "KRISH",
+   "TUNG",
+   "DOAB"
+  ],
+  "routes": [
+   "Raya:50:51.44",
+   "siege:51.45:53.46",
+   "counter:52.12:54.4"
+  ],
+  "battle": "",
+  "changes": [
+   [
+    51.45,
+    8
+   ]
+  ],
+  "id": 11,
+  "stop": 1637
+ },
+ {
+  "start": 1637,
+  "chapter": 5,
+  "era": 8,
+  "camera": [
+   76.93,
+   16.23,
+   3.22
+  ],
+  "to": [
+   76.91,
+   16.49,
+   4.13
+  ],
+  "date": "15TH CENTURY",
+  "title": "A shifting frontier",
+  "note": "CROSSHATCH   /   CONTESTED GROUND",
+  "labels": [
+   "Raichur",
+   "Mudgal",
+   "Hampi",
+   "Gulbarga",
+   "KRISH",
+   "TUNG",
+   "DOAB"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [
+   [
+    55.25,
+    7
+   ]
+  ],
+  "id": 12,
+  "stop": 1761
+ },
+ {
+  "start": 1761,
+  "chapter": 6,
+  "era": 5,
+  "camera": [
+   77.7,
+   14.4,
+   13.28
+  ],
+  "to": [
+   77.53,
+   13.59,
+   12.32
+  ],
+  "date": "1377  –  1446",
+  "title": "The Sangama rulers",
+  "note": "STRIPES   /   COASTAL TIES & TRIBUTE",
+  "labels": [
+   "Hampi",
+   "Raichur",
+   "Gulbarga",
+   "Madurai",
+   "Calicut",
+   "Quilon",
+   "GOLD",
+   "BAY",
+   "TAMILN",
+   "KERALA"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [
+   [
+    61.84,
+    7
+   ]
+  ],
+  "id": 13,
+  "stop": 1970
+ },
+ {
+  "start": 1970,
+  "chapter": 6,
+  "era": 7,
+  "camera": [
+   76.55,
+   15.78,
+   4.76
+  ],
+  "to": [
+   76.55,
+   15.78,
+   4.403
+  ],
+  "date": "c. 1420s  –  1446",
+  "title": "Deva Raya II",
+  "note": "MUSLIM ARCHERS TRAIN THE ROYAL ARMY",
+  "labels": [
+   "Hampi!",
+   "Mudgal",
+   "Raichur",
+   "Adoni",
+   "KRISH",
+   "TUNG"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 14,
+  "stop": 2103
+ },
+ {
+  "start": 2103,
+  "chapter": 7,
+  "era": 7,
+  "camera": [
+   81.33,
+   17.19,
+   12.99
+  ],
+  "to": [
+   81.33,
+   17.19,
+   12.01575
+  ],
+  "date": "c. 1450s  –  1470s",
+  "title": "The eastern contest",
+  "note": "GAJAPATI ADVANCE   /   COASTAL ANDHRA",
+  "labels": [
+   "Cuttack",
+   "Hampi",
+   "Udayagiri",
+   "Kondavidu",
+   "Masulipatam",
+   "ODIS",
+   "BAY2",
+   "GAJA"
+  ],
+  "routes": [
+   "Kapila:70.18:73.14"
+  ],
+  "battle": "",
+  "changes": [
+   [
+    70.89,
+    9
+   ]
+  ],
+  "id": 15,
+  "stop": 2197
+ },
+ {
+  "start": 2197,
+  "chapter": 7,
+  "era": 9,
+  "camera": [
+   78.1,
+   15.61,
+   12.8
+  ],
+  "to": [
+   78.1,
+   15.61,
+   11.840000000000002
+  ],
+  "date": "1485  –  1509",
+  "title": "A change of dynasty",
+  "note": "SALUVA   /   TULUVA",
+  "labels": [
+   "Hampi",
+   "Udayagiri",
+   "Bijapur",
+   "Bidar",
+   "Ahmadnagar",
+   "Golconda",
+   "Madurai",
+   "GOLD"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [
+   [
+    74.65,
+    10
+   ]
+  ],
+  "id": 16,
+  "stop": 2298
+ },
+ {
+  "start": 2298,
+  "chapter": 8,
+  "era": 10,
+  "camera": [
+   77.86,
+   14.54,
+   13.92
+  ],
+  "to": [
+   77.86,
+   14.54,
+   12.876000000000001
+  ],
+  "date": "1509  –  1529",
+  "title": "Krishnadevaraya",
+  "note": "GOLD   /   EMPIRE AND ITS NAYAKAS",
+  "labels": [
+   "Hampi",
+   "Bijapur",
+   "Golconda",
+   "Udayagiri",
+   "Kondavidu",
+   "Madurai",
+   "GOLD",
+   "BAY"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 17,
+  "stop": 2472
+ },
+ {
+  "start": 2472,
+  "chapter": 8,
+  "era": 10,
+  "camera": [
+   80.03,
+   15.95,
+   8.89
+  ],
+  "to": [
+   80.39,
+   16.34,
+   8.9
+  ],
+  "date": "1513  –  1519",
+  "title": "The eastern forts",
+  "note": "UDAYAGIRI   1514      /      KONDAVIDU   1515",
+  "labels": [
+   "Udayagiri",
+   "Kondavidu",
+   "Hampi",
+   "Rajahmundry",
+   "Simhachalam",
+   "ANDH"
+  ],
+  "routes": [
+   "east1:82.47:83.39",
+   "east2:83.43:84.41",
+   "east3:84.45:85.77"
+  ],
+  "battle": "",
+  "changes": [
+   [
+    83.44,
+    11
+   ],
+   [
+    84.49,
+    12
+   ],
+   [
+    85.87,
+    13
+   ]
+  ],
+  "id": 18,
+  "stop": 2594
+ },
+ {
+  "start": 2594,
+  "chapter": 9,
+  "era": 13,
+  "camera": [
+   76.55,
+   16.098,
+   3.4
+  ],
+  "to": [
+   76.68,
+   16.168,
+   2.4
+  ],
+  "date": "MAY 1520",
+  "title": "The battle of Raichur",
+  "note": "ISMAIL ADIL SHAH   /   KRISHNADEVARAYA",
+  "labels": [
+   "Bijapur",
+   "Hampi",
+   "Mudgal",
+   "Raichur",
+   "KRISH",
+   "TUNG"
+  ],
+  "routes": [
+   "KrishnaRaya:86.58:91.29",
+   "Ismail:86.91:91.29"
+  ],
+  "battle": "Field:91.31",
+  "changes": [
+   [
+    92.46,
+    14
+   ]
+  ],
+  "id": 19,
+  "stop": 2810
+ },
+ {
+  "start": 2810,
+  "chapter": 9,
+  "era": 14,
+  "camera": [
+   77.359,
+   16.261,
+   0.67
+  ],
+  "to": [
+   77.359,
+   16.261,
+   0.61975
+  ],
+  "date": "1520",
+  "title": "Raichur Fort",
+  "note": "CANNON   /   MATCHLOCKS   /   FORT CAPTURED",
+  "labels": [
+   "Raichur!",
+   "RIVER",
+   "NFIELD"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 20,
+  "stop": 2908
+ },
+ {
+  "start": 2908,
+  "chapter": 9,
+  "era": 14,
+  "camera": [
+   77.56,
+   13.32,
+   11.9
+  ],
+  "to": [
+   77.78,
+   12.65,
+   10.83
+  ],
+  "date": "1520s",
+  "title": "The southern empire",
+  "note": "STRIPES   /   KERALA TRADE & INFLUENCE",
+  "labels": [
+   "Hampi",
+   "Madurai",
+   "Bhatkal",
+   "Calicut",
+   "Quilon",
+   "Pulicat",
+   "TAMILN",
+   "KERALA",
+   "GOLD",
+   "BAY"
+  ],
+  "routes": [
+   "west:97.09:98.47",
+   "inland:98.02:99.82"
+  ],
+  "battle": "",
+  "changes": [],
+  "id": 21,
+  "stop": 3000
+ },
+ {
+  "start": 3000,
+  "chapter": 9,
+  "era": 14,
+  "camera": [
+   76.81,
+   14.71,
+   8.58
+  ],
+  "to": [
+   76.81,
+   14.71,
+   7.9365000000000006
+  ],
+  "date": "16TH CENTURY",
+  "title": "Hampi’s markets",
+  "note": "INLAND ROADS   /   COASTAL PORTS",
+  "labels": [
+   "Hampi!",
+   "Goa",
+   "Bhatkal",
+   "Tirupati",
+   "Pulicat",
+   "ARAB"
+  ],
+  "routes": [
+   "goa:100.02:101.73",
+   "west:100.42:102.1",
+   "inland:100.5:103.29"
+  ],
+  "battle": "",
+  "changes": [],
+  "id": 22,
+  "stop": 3104
+ },
+ {
+  "start": 3104,
+  "chapter": 9,
+  "era": 14,
+  "camera": [
+   70.95,
+   19.34,
+   34.51
+  ],
+  "to": [
+   70.95,
+   19.34,
+   31.92175
+  ],
+  "date": "16TH CENTURY",
+  "title": "Indian Ocean trade",
+  "note": "HORSES IN   /   TEXTILES & SPICES OUT",
+  "labels": [
+   "Hormuz",
+   "Muscat",
+   "Hampi",
+   "Bhatkal",
+   "Pulicat",
+   "PERS",
+   "ARABIA",
+   "OCEAN"
+  ],
+  "routes": [
+   "horses:103.49:105.87",
+   "arabia:103.73:105.82",
+   "exports:105.92:108.11",
+   "cloth:105.96:108.25"
+  ],
+  "battle": "",
+  "changes": [],
+  "id": 23,
+  "stop": 3249
+ },
+ {
+  "start": 3249,
+  "chapter": 9,
+  "era": 14,
+  "camera": [
+   76.455,
+   15.319,
+   0.127
+  ],
+  "to": [
+   76.458,
+   15.317,
+   0.116
+  ],
+  "date": "16TH CENTURY",
+  "title": "Water for the capital",
+  "note": "RIVER   /   CANAL   /   RESERVOIR   /   FIELDS",
+  "labels": [
+   "Anicut",
+   "Kamalapura",
+   "Hampi",
+   "LOCALW"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 24,
+  "stop": 3425
+ },
+ {
+  "start": 3425,
+  "chapter": 9,
+  "era": 14,
+  "camera": [
+   76.4673,
+   15.334,
+   0.0415
+  ],
+  "to": [
+   76.4673,
+   15.334,
+   0.037
+  ],
+  "date": "16TH CENTURY",
+  "title": "The sacred city",
+  "note": "THE TEMPLES OF HAMPI",
+  "labels": [
+   "Virupaksha",
+   "Vitthala",
+   "Royal",
+   "SACRED"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 25,
+  "stop": 3590
+ },
+ {
+  "start": 3590,
+  "chapter": 9,
+  "era": 14,
+  "camera": [
+   77.95,
+   13.61,
+   10.57
+  ],
+  "to": [
+   77.95,
+   13.61,
+   9.77725
+  ],
+  "date": "16TH CENTURY",
+  "title": "Languages of the court",
+  "note": "TELUGU   /   KANNADA   /   SANSKRIT   /   TAMIL",
+  "labels": [
+   "Hampi",
+   "Kanchi",
+   "Srirangam",
+   "Madurai",
+   "Bhatkal",
+   "GOLD",
+   "BAY"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 26,
+  "stop": 3721
+ },
+ {
+  "start": 3721,
+  "chapter": 9,
+  "era": 14,
+  "camera": [
+   77.9,
+   14.44,
+   5.57
+  ],
+  "to": [
+   77.9,
+   14.44,
+   5.15225
+  ],
+  "date": "1509  –  1529",
+  "title": "Amuktamalyada",
+  "note": "KRISHNADEVARAYA   /   A TELUGU POEM",
+  "labels": [
+   "Hampi!",
+   "Tirumala",
+   "Penukonda",
+   "TUNG"
+  ],
+  "routes": [
+   "temples:124.45:127.79"
+  ],
+  "battle": "",
+  "changes": [],
+  "id": 27,
+  "stop": 3842
+ },
+ {
+  "start": 3842,
+  "chapter": 10,
+  "era": 15,
+  "camera": [
+   77.4,
+   16.03,
+   9.45
+  ],
+  "to": [
+   77.4,
+   16.03,
+   8.741249999999999
+  ],
+  "date": "MID-16TH CENTURY",
+  "title": "Across political lines",
+  "note": "THE DECCAN COURTS   /   VIJAYANAGARA",
+  "labels": [
+   "Hampi",
+   "Bijapur",
+   "Golconda",
+   "Ahmadnagar",
+   "Bidar",
+   "Raichur",
+   "GOLD"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 28,
+  "stop": 3968
+ },
+ {
+  "start": 3968,
+  "chapter": 10,
+  "era": 15,
+  "camera": [
+   76.98,
+   16.94,
+   6.32
+  ],
+  "to": [
+   76.98,
+   16.94,
+   5.846000000000001
+  ],
+  "date": "MID-16TH CENTURY",
+  "title": "Shifting alliances",
+  "note": "DASHED LINKS   /   DIPLOMACY OVER TIME",
+  "labels": [
+   "Hampi",
+   "Bijapur",
+   "Golconda",
+   "Ahmadnagar",
+   "Bidar",
+   "KRISH"
+  ],
+  "routes": [
+   "alliance:132.6:134.79",
+   "accord:134.79:137.2"
+  ],
+  "battle": "",
+  "changes": [],
+  "id": 29,
+  "stop": 4128
+ },
+ {
+  "start": 4128,
+  "chapter": 10,
+  "era": 15,
+  "camera": [
+   76.68,
+   17.29,
+   6.29
+  ],
+  "to": [
+   76.68,
+   17.29,
+   5.81825
+  ],
+  "date": "JANUARY 1565",
+  "title": "The Deccan coalition",
+  "note": "FOUR SULTANATES MARCH SOUTH",
+  "labels": [
+   "Ahmadnagar",
+   "Bijapur",
+   "Golconda",
+   "Bidar",
+   "Hampi",
+   "Talikota",
+   "Raichur"
+  ],
+  "routes": [
+   "Adil:140.74:144.88",
+   "Nizam:140.96:144.88",
+   "Qutb:142.47:144.94",
+   "Barid:143.1:144.92",
+   "Rama:142.89:144.9"
+  ],
+  "battle": "",
+  "changes": [],
+  "id": 30,
+  "stop": 4351
+ },
+ {
+  "start": 4351,
+  "chapter": 10,
+  "era": 15,
+  "camera": [
+   76.56,
+   15.99,
+   2.49
+  ],
+  "to": [
+   76.56,
+   16.124,
+   2.03
+  ],
+  "date": "JANUARY 1565",
+  "title": "Talikota",
+  "note": "RAKSHASA-TANGADI   /   APPROXIMATE SITE",
+  "labels": [
+   "Talikota",
+   "Hampi",
+   "Raichur",
+   "TKR",
+   "TUNG"
+  ],
+  "routes": [
+   "Rama:145.04:147.42",
+   "Adil:145.04:147.42",
+   "Qutb:145.04:147.42"
+  ],
+  "battle": "Tangadi:147.45",
+  "changes": [],
+  "id": 31,
+  "stop": 4504
+ },
+ {
+  "start": 4504,
+  "chapter": 10,
+  "era": 15,
+  "camera": [
+   76.32,
+   16.19,
+   1.367
+  ],
+  "to": [
+   76.38,
+   15.88,
+   1.9
+  ],
+  "date": "1565",
+  "title": "Rama Raya falls",
+  "note": "THE COALITION WINS ON THE KRISHNA",
+  "labels": [
+   "Talikota",
+   "Tangadi",
+   "TKR",
+   "Mudgal"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 32,
+  "stop": 4613
+ },
+ {
+  "start": 4613,
+  "chapter": 10,
+  "era": 15,
+  "camera": [
+   76.38,
+   15.77,
+   1.8
+  ],
+  "to": [
+   76.4,
+   15.58,
+   1.45
+  ],
+  "date": "AFTER TALIKOTA  /  1565",
+  "title": "The sack of Hampi",
+  "note": "THE IMPERIAL COURT LEAVES THE CAPITAL",
+  "labels": [
+   "Tangadi",
+   "Hampi",
+   "TKR",
+   "TUNG"
+  ],
+  "routes": [
+   "sack:153.81:155.71"
+  ],
+  "battle": "",
+  "changes": [
+   [
+    156.35,
+    16
+   ]
+  ],
+  "id": 33,
+  "stop": 4750
+ },
+ {
+  "start": 4750,
+  "chapter": 11,
+  "era": 16,
+  "camera": [
+   77.61,
+   14.15,
+   6.1
+  ],
+  "to": [
+   77.61,
+   14.15,
+   5.6425
+  ],
+  "date": "1565  –  1570s",
+  "title": "Tirumala regroups",
+  "note": "THE ARAVIDU COURT   /   PENUKONDA",
+  "labels": [
+   "Hampi",
+   "Penukonda",
+   "Chandragiri",
+   "TUNG"
+  ],
+  "routes": [
+   "court1:158.96:162.47"
+  ],
+  "battle": "",
+  "changes": [],
+  "id": 34,
+  "stop": 4893
+ },
+ {
+  "start": 4893,
+  "chapter": 11,
+  "era": 16,
+  "camera": [
+   78.38,
+   13.78,
+   5.39
+  ],
+  "to": [
+   78.38,
+   13.78,
+   4.98575
+  ],
+  "date": "c. 1592",
+  "title": "A new seat of power",
+  "note": "THE COURT MOVES SOUTHEAST",
+  "labels": [
+   "Penukonda",
+   "Chandragiri",
+   "Vellore"
+  ],
+  "routes": [
+   "court2:163.19:165.42"
+  ],
+  "battle": "",
+  "changes": [
+   [
+    163.87,
+    17
+   ]
+  ],
+  "id": 35,
+  "stop": 4974
+ },
+ {
+  "start": 4974,
+  "chapter": 11,
+  "era": 17,
+  "camera": [
+   78.67,
+   13.04,
+   6.77
+  ],
+  "to": [
+   78.67,
+   13.04,
+   6.26225
+  ],
+  "date": "EARLY 17TH CENTURY",
+  "title": "The Aravidu court",
+  "note": "HATCHING   /   AUTONOMOUS NAYAKA CENTRES",
+  "labels": [
+   "Chandragiri",
+   "Vellore",
+   "Gingee",
+   "Thanjavur",
+   "Penukonda"
+  ],
+  "routes": [
+   "court3:166.17:168.72"
+  ],
+  "battle": "",
+  "changes": [
+   [
+    166.98,
+    18
+   ]
+  ],
+  "id": 36,
+  "stop": 5078
+ },
+ {
+  "start": 5078,
+  "chapter": 11,
+  "era": 15,
+  "camera": [
+   76.47,
+   16.34,
+   3.62
+  ],
+  "to": [
+   76.47,
+   16.34,
+   3.3485000000000005
+  ],
+  "date": "1565  /  THE VERDICT",
+  "title": "Who won at Talikota?",
+  "note": "VICTORY FOR THE DECCAN COALITION",
+  "labels": [
+   "Talikota",
+   "Tangadi",
+   "Hampi",
+   "Bijapur",
+   "Raichur",
+   "KRISH",
+   "TUNG"
+  ],
+  "routes": [],
+  "battle": "",
+  "changes": [],
+  "id": 37,
+  "stop": 5219
+ },
+ {
+  "start": 5219,
+  "chapter": 11,
+  "era": 18,
+  "camera": [
+   77.94,
+   13.98,
+   7.31
+  ],
+  "to": [
+   77.93,
+   13.32,
+   11.66
+  ],
+  "date": "17TH CENTURY",
+  "title": "Beyond the capital",
+  "note": "HAMPI   /   PENUKONDA   /   CHANDRAGIRI",
+  "labels": [
+   "Hampi",
+   "Penukonda",
+   "Chandragiri",
+   "Vellore",
+   "Madurai"
+  ],
+  "routes": [
+   "court1:174.15:175.38",
+   "court2:175.38:176.39",
+   "court3:176.39:177.55"
+  ],
+  "battle": "",
+  "changes": [],
+  "id": 38,
+  "stop": 5355
+ }
+]
