@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+Recut/sequence/
+Recut/edit/Picture.mp4
+Recut/audio/*.wav
+Recut/source/*.wav
+Recut/source/*.mp3
+outputs/*.mp4
+*.qgz~
+*.aux.xml
+*.tmp
